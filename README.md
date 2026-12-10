@@ -1,6 +1,6 @@
 # HEILOS Analytics
 
-HEILOS Analytics is an independently developed privacy-first web and product analytics platform.
+HEILOS Analytics is a privacy-first web and product analytics platform.
 
 **Developer:** B. Mokshith Manikanta
 
