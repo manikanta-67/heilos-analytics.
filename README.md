@@ -1,144 +1,55 @@
-<p align="center">
-  <img src="https://content.umami.is/website/images/umami-logo.png" alt="Umami Logo" width="100">
-</p>
+# HEILOS Analytics
 
-<h1 align="center">Umami</h1>
+HEILOS Analytics is a privacy-first web and product analytics platform.
 
-<p align="center">
-  <i>Umami is an open-source web and product analytics platform. Understand acquisition, behavior, conversion, and retention with privacy-first analytics — no cookies, self-hosted or in the cloud.</i>
-</p>
+**Maintainer:** B. Mokshith Manikanta
 
-<p align="center">
-  <a href="https://github.com/umami-software/umami/releases"><img src="https://img.shields.io/github/release/umami-software/umami.svg" alt="GitHub Release" /></a>
-  <a href="https://github.com/umami-software/umami/blob/master/LICENSE"><img src="https://img.shields.io/github/license/umami-software/umami.svg" alt="MIT License" /></a>
-  <a href="https://github.com/umami-software/umami/actions"><img src="https://img.shields.io/github/actions/workflow/status/umami-software/umami/ci.yml" alt="Build Status" /></a>
-  <a href="https://cloud.umami.is/share/LGazGOecbDtaIwDr/umami.is" style="text-decoration: none;"><img src="https://img.shields.io/badge/Try%20Demo%20Now-Click%20Here-brightgreen" alt="Umami Demo" /></a>
-</p>
+This customized fork is based on the [Umami project](https://github.com/umami-software/umami). Upstream copyright and license notices are retained as required by the MIT License.
 
----
-
-## 🚀 Getting Started
-
-A detailed getting started guide can be found at [umami.is/docs](https://umami.is/docs/).
-
----
-
-## 🛠 Installing from Source
+## Getting started
 
 ### Requirements
 
-- A server with Node.js version 20.19+ (22 LTS recommended).
-- A PostgreSQL database version v12.14+.
+- Node.js 20.19 or later (Node.js 22 LTS recommended)
+- PostgreSQL 12.14 or later
+- pnpm 12.3.4
 
-### Get the source code and install packages
+### Install from source
 
 ```bash
-git clone https://github.com/umami-software/umami.git
-cd umami
+git clone https://github.com/manikanta-67/heilos-analiytics.git
+cd heilos-analiytics
 pnpm install
 ```
 
-### Configure Umami
-
-Create an `.env` file with the following:
+Create an `.env` file with your database connection and application secret:
 
 ```bash
 DATABASE_URL=connection-url
-APP_SECRET=random-string  # generate with: openssl rand -hex 32
+APP_SECRET=random-string
 ```
 
-The connection URL format:
+Generate a secure secret with `openssl rand -hex 32`, then build and start the application:
 
 ```bash
-postgresql://username:mypassword@localhost:5432/mydb
+pnpm build
+pnpm start
 ```
 
-### Build the Application
+The application is available at `http://localhost:3000` by default. See the project documentation for deployment and configuration details.
 
-```bash
-pnpm run build
-```
+## Docker
 
-The build step will create tables in your database if you are installing for the first time. It will also create a login user with username **admin** and password **umami**. You will be required to change this password after signing in.
-
-### Start the Application
-
-```bash
-pnpm run start
-```
-
-By default, this will launch the application on `http://localhost:3000`. You will need to either [proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) requests from your web server or change the [port](https://nextjs.org/docs/api-reference/cli#production) to serve the application directly.
-
-To bind to the `HOSTNAME` and `PORT` set in your `.env` file, start with `pnpm run start:env` instead.
-
----
-
-## 🐳 Installing with Docker
-
-Umami provides Docker images as well as a Docker compose file for easy deployment.
-
-Docker image:
-
-```bash
-docker pull docker.umami.is/umami-software/umami:latest
-```
-
-Docker compose (Runs Umami with a PostgreSQL database):
+Use Docker Compose to start the application and its database:
 
 ```bash
 docker compose up -d
 ```
 
----
+## Contributing
 
-## 🔄 Getting Updates
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution guidelines.
 
-To get the latest features, simply do a pull, install any new dependencies, and rebuild:
+## License
 
-```bash
-git pull
-pnpm install
-pnpm build
-```
-
-To update the Docker image, simply pull the new images and rebuild:
-
-```bash
-docker compose pull
-docker compose up --force-recreate -d
-```
-
----
-
-## 🛟 Support
-
-<p align="center">
-  <a href="https://github.com/umami-software/umami"><img src="https://img.shields.io/badge/GitHub--blue?style=social&logo=github" alt="GitHub" /></a>
-  <a href="https://twitter.com/umami_software"><img src="https://img.shields.io/badge/Twitter--blue?style=social&logo=twitter" alt="Twitter" /></a>
-  <a href="https://linkedin.com/company/umami-software"><img src="https://img.shields.io/badge/LinkedIn--blue?style=social&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://umami.is/discord"><img src="https://img.shields.io/badge/Discord--blue?style=social&logo=discord" alt="Discord" /></a>
-</p>
-
-[release-shield]: https://img.shields.io/github/release/umami-software/umami.svg
-[releases-url]: https://github.com/umami-software/umami/releases
-[license-shield]: https://img.shields.io/github/license/umami-software/umami.svg
-[license-url]: https://github.com/umami-software/umami/blob/master/LICENSE
-[build-shield]: https://img.shields.io/github/actions/workflow/status/umami-software/umami/ci.yml
-[build-url]: https://github.com/umami-software/umami/actions
-[github-shield]: https://img.shields.io/badge/GitHub--blue?style=social&logo=github
-[github-url]: https://github.com/umami-software/umami
-[twitter-shield]: https://img.shields.io/badge/Twitter--blue?style=social&logo=twitter
-[twitter-url]: https://twitter.com/umami_software
-[linkedin-shield]: https://img.shields.io/badge/LinkedIn--blue?style=social&logo=linkedin
-[linkedin-url]: https://linkedin.com/company/umami-software
-[discord-shield]: https://img.shields.io/badge/Discord--blue?style=social&logo=discord
-[discord-url]: https://discord.com/invite/4dz4zcXYrQ
-
-
----
-
-## Customized Fork Maintainer
-
-**B. Mokshith Manikanta** — Founder of this customized fork and Project Maintainer.
-
-This repository is based on the original [Umami project](https://github.com/umami-software/umami). The original project authorship, copyright notices, and MIT License are preserved.
+This project is distributed under the MIT License. See [LICENSE](./LICENSE) for the license text and required upstream copyright notice.
