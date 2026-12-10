@@ -8,6 +8,8 @@ This customized fork is based on the [Umami project](https://github.com/umami-so
 
 ## Getting started
 
+See the [Umami documentation](https://umami.is/docs/) for configuration and usage guidance.
+
 ### Requirements
 
 - Node.js 20.19 or later (Node.js 22 LTS recommended)
@@ -36,9 +38,15 @@ pnpm build
 pnpm start
 ```
 
-The application is available at `http://localhost:3000` by default. See the project documentation for deployment and configuration details.
+The application is available at `http://localhost:3000` by default. See the [deployment documentation](https://umami.is/docs/guides) for more configuration guidance.
 
 ## Docker
+
+The upstream Umami Docker image can be downloaded with:
+
+```bash
+docker pull docker.umami.is/umami-software/umami:latest
+```
 
 Use Docker Compose to start the application and its database:
 
