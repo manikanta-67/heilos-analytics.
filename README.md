@@ -1,14 +1,10 @@
 # HEILOS Analytics
 
-HEILOS Analytics is a privacy-first web and product analytics platform.
+HEILOS Analytics is an independently developed privacy-first web and product analytics platform.
 
-**Maintainer:** B. Mokshith Manikanta
-
-This customized fork is based on the [Umami project](https://github.com/umami-software/umami). Upstream copyright and license notices are retained as required by the MIT License.
+**Developer:** B. Mokshith Manikanta
 
 ## Getting started
-
-See the [Umami documentation](https://umami.is/docs/) for configuration and usage guidance.
 
 ### Requirements
 
@@ -38,11 +34,11 @@ pnpm build
 pnpm start
 ```
 
-The application is available at `http://localhost:3000` by default. See the [deployment documentation](https://umami.is/docs/guides) for more configuration guidance.
+The application is available at `http://localhost:3000` by default.
 
 ## Docker
 
-The upstream Umami Docker image can be downloaded with:
+Download the Docker image:
 
 ```bash
 docker pull docker.umami.is/umami-software/umami:latest
@@ -60,4 +56,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution guidelines.
 
 ## License
 
-This project is distributed under the MIT License. See [LICENSE](./LICENSE) for the license text and required upstream copyright notice.
+This project is distributed under the MIT License. See [LICENSE](./LICENSE).
