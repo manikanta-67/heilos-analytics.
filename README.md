@@ -2,7 +2,17 @@
 
 HEILOS Analytics is a privacy-first web and product analytics platform.
 
-**Developer:** B. Mokshith Manikanta
+**Founder & Project Maintainer:** [B. Mokshith Manikanta](https://github.com/manikanta-67)
+
+## Contributors
+
+Thanks to everyone who contributes to HEILOS Analytics!
+
+| Name | GitHub Profile | Role |
+|---|---|---|
+| B. Mokshith Manikanta | [@manikanta-67](https://github.com/manikanta-67) | Founder & Project Maintainer |
+| K. Anirudh | [@andykthebest-cmyk](https://github.com/andykthebest-cmyk) | Contributor |
+| S. Hitesh Jain | [@hiteshjain-67](https://github.com/hiteshjain-67) | Contributor |
 
 ## Getting started
 
@@ -53,7 +63,3 @@ docker compose up -d
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution guidelines.
-
-## License
-
-This project is distributed under the MIT License. See [LICENSE](./LICENSE).
